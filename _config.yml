@@ -11,10 +11,10 @@ locale                   : "en-US"
 title                    : "Yizhou Yao"
 title_separator          : "-"
 name                     : &name "Yizhou Yao"
-description              : &description "Personal website of Yizhou Yao, Ph.D. student at SJTU"
-url                      : https://sjtu-YizhouYao.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+description              : &description "Personal website of Yizhou Yao, Post-Doc at NTU"
+url                      : https://yaoyizhou0620.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "sjtu-YizhouYao.github.io"
+repository               : "yaoyizhou0620.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
@@ -25,8 +25,8 @@ author:
   name             : "Yizhou Yao"
   pronouns         : # example: "she/her"  
   bio              : "Cryptography"
-  location         : "Shanghai, China"
-  employer         : "Shanghai Jiao Tong University"
+  location         : "Singapore"
+  employer         : "Nanyang Technological University"
   uri              : # URL
   email            : "yaoyizhou0620@sjtu.edu.cn" 
 
@@ -43,7 +43,7 @@ author:
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : "sjtu-YizhouYao"
+  github           : "yaoyizhou0620"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
