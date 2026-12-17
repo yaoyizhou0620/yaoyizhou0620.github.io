@@ -25,13 +25,17 @@ I am a post-doctoral researcher at Nanyang Technological University, under the j
 (Authors listed in alphabet order)
 
 **2026:**  
+-12. *Quasar: A Field-Agnostic Polynomial Commitment Scheme with Polylogarithmic Verification from Quasi-Abelian Codes*    
+  Yuhao Jia, Zhe Li, Chaoping Xing, **Yizhou Yao**, and Chen Yuan
+  To appear at USENIX Security 2027 [ePrint](https://eprint.iacr.org/2026/1839)  
+
 -11. *Batched Oblivious Transfer with Square-Root Communication*     
   Yicheng Li, Claudio Orlandi, Lawrence Roy, and **Yizhou Yao**    
   CIC 2026 [IACR](https://doi.org/10.62056/ah89ksa5v) [ePrint](https://eprint.iacr.org/2026/1541)
 
 -10. *Efficient Pseudorandom Correlation Generators over Binary Extension Fields and More*        
   Zhe Li, Hongqing Liu, Chaoping Xing, **Yizhou Yao**, and Chen Yuan   
-  To appear at ASIACRYPT 2026 [ePrint](https://eprint.iacr.org/2026/1940)
+  ASIACRYPT 2026 [Springer](https://link.springer.com/chapter/10.1007/978-3-032-45166-8_4) [ePrint](https://eprint.iacr.org/2026/1940)
 
 -9. *Faster Pseudorandom Correlation Generators via Walsh-Hadamard Transform*     
   Zhe Li, Hongqing Liu, Chaoping Xing, **Yizhou Yao**, and Chen Yuan   
@@ -82,13 +86,13 @@ I am a post-doctoral researcher at Nanyang Technological University, under the j
   Zhe Li, Chaoping Xing, **Yizhou Yao**, Chen Yuan, and Ruiqi Zhu 
   [ePrint](https://eprint.iacr.org/2026/2133)
 
-- *ReedWeave: Faster Reed-Solomon Polynomial Commitments from Interleaving and Folding*    
+- *ReedWeave: Faster Reed-Solomon Polynomial Commitments from Interleaving and Folding*     
   Yuhao Jia, Zhe Li, Chaoping Xing, **Yizhou Yao**, Chen Yuan, and Jielong Zhang 
   [ePrint](https://eprint.iacr.org/2026/2147)
 
-- *Quasar: A Field-Agnostic Polynomial Commitment Scheme with Polylogarithmic Verification from Quasi-Abelian Codes*    
-  Yuhao Jia, Zhe Li, Chaoping Xing, **Yizhou Yao**, and Chen Yuan
-  [ePrint](https://eprint.iacr.org/2026/1839)  
+- *Towards Statistical Quadratic Randomized Encoding with Optimal Size*   
+  Zhe Li, San Ling, Huaxiong Wang, and **Yizhou Yao**   
+  [ePrint](https://eprint.iacr.org/2026/3291)
 
 <h2 id="experience"> Experience & Service</h2>
 
