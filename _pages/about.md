@@ -79,15 +79,15 @@ I am a post-doctoral researcher at Nanyang Technological University, under the j
 <h2 id="manuscripts"> Manuscripts</h2>
 
 - *More Efficient SNARKs via Quasi-Abelian Codes: Faster, Smaller, and Field-Agnostic*    
-  Zhe Li, Hongqing Liu, Chaoping Xing, **Yizhou Yao**, and Chen Yuan 
+  Zhe Li, Hongqing Liu, Chaoping Xing, **Yizhou Yao**, and Chen Yuan   
   [ePrint](https://eprint.iacr.org/2026/939)
 
 - *How to Fold Linear Error-Correcting Codes with Optimal Proximity Gaps*    
-  Zhe Li, Chaoping Xing, **Yizhou Yao**, Chen Yuan, and Ruiqi Zhu 
+  Zhe Li, Chaoping Xing, **Yizhou Yao**, Chen Yuan, and Ruiqi Zhu    
   [ePrint](https://eprint.iacr.org/2026/2133)
 
 - *ReedWeave: Faster Reed-Solomon Polynomial Commitments from Interleaving and Folding*     
-  Yuhao Jia, Zhe Li, Chaoping Xing, **Yizhou Yao**, Chen Yuan, and Jielong Zhang 
+  Yuhao Jia, Zhe Li, Chaoping Xing, **Yizhou Yao**, Chen Yuan, and Jielong Zhang    
   [ePrint](https://eprint.iacr.org/2026/2147)
 
 - *Towards Statistical Quadratic Randomized Encoding with Optimal Size*   
