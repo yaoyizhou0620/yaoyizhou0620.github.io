@@ -26,7 +26,7 @@ I am a post-doctoral researcher at Nanyang Technological University, under the j
 
 **2026:**  
 -12. *Quasar: A Field-Agnostic Polynomial Commitment Scheme with Polylogarithmic Verification from Quasi-Abelian Codes*    
-  Yuhao Jia, Zhe Li, Chaoping Xing, **Yizhou Yao**, and Chen Yuan
+  Yuhao Jia, Zhe Li, Chaoping Xing, **Yizhou Yao**, and Chen Yuan  
   To appear at USENIX Security 2027 [ePrint](https://eprint.iacr.org/2026/1839)  
 
 -11. *Batched Oblivious Transfer with Square-Root Communication*     
